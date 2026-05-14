@@ -3,6 +3,9 @@
 ## Overview
 Seshat AI is an advanced Air Control Navigation System utilizing machine learning and large language models to provide intelligent flight path analysis, route optimization, obstacle detection, and navigation decision support.
 
+## Demo
+[live demo](live_demo.gif)
+
 ## Architecture
 The system consists of the following components:
 - **Data Generator**: Synthesizes tabular data representing flight coordinates, speed, altitude, and weather metrics.
